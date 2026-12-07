@@ -180,7 +180,7 @@ All artwork used is meant to be official artwork from the time of the game's rel
 <tr>
  <td>Pac-Man / Ms. Pac-Man (unreleased) <img src="/pics/arcade/pacman.png" /></td> 
  <td>Pac-Land (by <a href="https://patreon.com/jotego">Jotego</a>)<img src="/pics/arcade/jtpaclan.png" /></td>
- <td>Pole Position (unreleased) <img src="/pics/arcade/polepos.png" /></td>
+ <td>Pole Position (by <a href="https://patreon.com/jotego">Jotego</a>) <img src="/pics/arcade/jtpole.png" /></td>
 </tr>
 <tr>
  <td>Rally-X (unreleased) <img src="/pics/arcade/rallyx.png" /></td>
